@@ -100,4 +100,4 @@ If a destination exists, choose a new path. An identical source-generation rerun
 is safe, but export/restore intentionally refuse existing destinations. If a
 schema or financial validation fails, retain the evidence and investigate instead
 of editing original records or changing ground truth. See
-[manual service commands](../MANUAL_REVIEW_GUIDE.md) for advanced operations.
+[manual service commands](operations/MANUAL_REVIEW_GUIDE.md) for advanced operations.

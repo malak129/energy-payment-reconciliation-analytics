@@ -16,10 +16,11 @@ affiliation, endorsement, company-data access or employment experience.
 ![Executive overview showing synthetic receivables, cash and passing controls](docs/images/01-executive-overview.jpg)
 ![Financial analytics showing monthly synthetic payment and invoice activity](docs/images/05-financial-analytics.jpg)
 
+[Documentation index](docs/INDEX.md) ·
 [Seven-page screenshot gallery](docs/SCREENSHOTS.md) ·
 [Five-minute demo](docs/DEMO_GUIDE.md) ·
 [Architecture](docs/ARCHITECTURE.md) ·
-[Release verification](PHASE_8_VERIFICATION.md)
+[Release verification](docs/phases/PHASE_8_VERIFICATION.md)
 
 ## Why this project
 
@@ -71,7 +72,7 @@ every invoice/payment balance, account/customer totals and monthly stocks. Its
 249 tests passed, including seeded property tests; combined statement/branch
 coverage was 89.92%. Phase 8's local suite passes **250 tests**, including a new
 fresh-baseline report-demo regression; current
-checks and remote CI status are recorded in [release verification](PHASE_8_VERIFICATION.md).
+checks and remote CI status are recorded in [release verification](docs/phases/PHASE_8_VERIFICATION.md). 
 
 ## Architecture and workflow
 
@@ -95,7 +96,7 @@ flowchart LR
 
 The engine has no Streamlit or Excel dependency. UI and CLI reuse application
 services; reporting reads accepted snapshots without rematching. See the
-[architecture guide](docs/ARCHITECTURE.md) and [physical schema](DATABASE_ARCHITECTURE.md).
+[architecture guide](docs/ARCHITECTURE.md) and [physical schema](docs/reference/DATABASE_ARCHITECTURE.md).
 
 **Stack:** Python 3.11+, Pydantic, SQLAlchemy Core/SQLite, pandas, NumPy,
 XlsxWriter, openpyxl, Streamlit and Plotly. Development checks use pytest,
@@ -199,8 +200,8 @@ docs/                  Architecture, walkthrough, screenshots and presentation
 .github/workflows/     Credential-free quality CI
 ```
 
-Detailed contracts remain in [DATA_MODEL.md](DATA_MODEL.md),
-[BUSINESS_RULES.md](BUSINESS_RULES.md) and [RECONCILIATION_ENGINE.md](RECONCILIATION_ENGINE.md).
+Detailed contracts remain in [DATA_MODEL.md](docs/reference/DATA_MODEL.md),
+[BUSINESS_RULES.md](docs/reference/BUSINESS_RULES.md) and [RECONCILIATION_ENGINE.md](docs/reference/RECONCILIATION_ENGINE.md).
 Older phase reports are dated development records; generated artifacts they
 reference are intentionally excluded from the public repository.
 
@@ -216,7 +217,7 @@ Python control results have been inspected.
 Future work could add reviewed input adapters, authenticated access, an explicit
 migration/rebase procedure and broader performance/compatibility testing. None is
 presented as implemented. See [limitations](docs/LIMITATIONS.md),
-[security review](SECURITY_REVIEW.md) and [measured performance](PERFORMANCE_REPORT.md).
+[security review](docs/quality/SECURITY_REVIEW.md) and [measured performance](docs/quality/PERFORMANCE_REPORT.md).
 
 ## License and portfolio use
 

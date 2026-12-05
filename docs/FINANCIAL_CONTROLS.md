@@ -79,7 +79,7 @@ allocated value/adjusted receivable value; it is neither metric. 343 review item
 include 98 residual-credit items plus 245 unresolved positive-cash receipts.
 The separate evaluator refuses manually judged ledgers as automatic baselines.
 
-Read [business rules](../BUSINESS_RULES.md), [KPI definitions](../KPI_DEFINITIONS.md)
-and the [independent QA report](../QUALITY_REPORT.md) for detailed scope. These
+Read [business rules](reference/BUSINESS_RULES.md), [KPI definitions](operations/KPI_DEFINITIONS.md)
+and the [independent QA report](quality/QUALITY_REPORT.md) for detailed scope. These
 controls validate a fictional receivables simulation, not statutory accounts,
 tax compliance or a double-entry general ledger.

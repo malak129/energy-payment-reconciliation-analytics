@@ -43,7 +43,7 @@ Phase 7 measured 90.73% statement and 86.69% branch coverage (89.92% combined).
 These are dated observations, not a claim that all possible financial behavior
 is covered. Its 249 passing cases are retained; Phase 8 adds a regression for the
 demonstration checker's valid empty Excel table before manual decisions exist.
-See [current release verification](../PHASE_8_VERIFICATION.md) for final counts.
+See [current release verification](phases/PHASE_8_VERIFICATION.md) for final counts.
 
 ## Default-size acceptance and evaluation
 
@@ -60,7 +60,7 @@ and removed with their temporary directory; run the README demo to keep reports.
 The original Phase 7 scripts also inspect private historical incident/backup and
 workbook artifacts. Those artifacts are intentionally excluded from publication;
 the original incident audit cannot be replayed from a clean clone alone. The
-portable release check and full pytest suite can. See [quality report](../QUALITY_REPORT.md)
+portable release check and full pytest suite can. See [quality report](quality/QUALITY_REPORT.md)
 for historical evidence and bounded independent-audit scope.
 
 ## GitHub Actions

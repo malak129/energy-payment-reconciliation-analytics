@@ -85,7 +85,7 @@ Business dates and UTC knowledge/audit timestamps are distinct. A historical
 report selects a persisted exact-date run; it does not filter today's debt to
 invent a historical balance.
 
-For implementation contracts, see [data model](../DATA_MODEL.md),
-[physical schema and transactions](../DATABASE_ARCHITECTURE.md),
-[matching rules](../RECONCILIATION_ENGINE.md) and
-[dashboard cache/write policy](../DASHBOARD_ARCHITECTURE.md).
+For implementation contracts, see [data model](reference/DATA_MODEL.md),
+[physical schema and transactions](reference/DATABASE_ARCHITECTURE.md),
+[matching rules](reference/RECONCILIATION_ENGINE.md) and
+[dashboard cache/write policy](operations/DASHBOARD_ARCHITECTURE.md).

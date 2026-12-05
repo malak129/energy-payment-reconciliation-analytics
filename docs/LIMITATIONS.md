@@ -51,7 +51,7 @@ Source files, operational audit and export details can contain local paths; do n
 substitute real customer data or credentials. The public screenshot gallery uses
 relative paths and fictional data only. Project Streamlit defaults apply when
 launched from the repository root; retain explicit loopback arguments. Review
-[security findings](../SECURITY_REVIEW.md) before modifying deployment assumptions.
+[security findings](quality/SECURITY_REVIEW.md) before modifying deployment assumptions.
 
 ## Reporting and performance
 
@@ -65,7 +65,7 @@ Python financial aggregation remains integer cents.
 The Phase 7 default/750-customer timings are single observations on a specific
 Windows machine under concurrent load. They are not latency guarantees, browser
 benchmarks or evidence of unbounded scale. Audit pagination and small bounded
-caches reduce repeated work at the tested scale. See [performance evidence](../PERFORMANCE_REPORT.md).
+caches reduce repeated work at the tested scale. See [performance evidence](quality/PERFORMANCE_REPORT.md).
 
 ## Public reproducibility
 
@@ -74,7 +74,7 @@ artifacts, workbooks, logs, environments and caches. Generate your own fixtures
 and run the portable release check. Historical verification reports deliberately
 retain their dated results and may reference excluded development evidence; those
 paths are not promised downloads. Current release status is authoritative in
-[Phase 8 verification](../PHASE_8_VERIFICATION.md).
+[Phase 8 verification](phases/PHASE_8_VERIFICATION.md).
 
 Local setup was verified on Windows/Python 3.12; remote matrix results are stated
 only once GitHub reports them. Requirements use bounded version ranges, not an
